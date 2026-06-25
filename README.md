@@ -1,4 +1,4 @@
-# TDM-PUF Triple-Key Authentication System 🛡️
+# TDM-PUF Triple-Key Authentication System
 
 <div align="center">
 
@@ -14,7 +14,7 @@
 
 ---
 
-## 📖 Table of Contents
+## Table of Contents
 
 - [Overview](#-overview)
 - [System Architecture](#-system-architecture)
@@ -31,7 +31,7 @@
 
 ---
 
-## 📖 Overview
+## Overview
 
 This project implements a state-of-the-art authentication system based on **Time-Domain Multiplexing Physical Unclonable Functions (TDM-PUF)**. It utilizes a "Triple-Key" verification strategy to ensure that a physical tag is not only genuine but is being verified at the correct moment in time.
 
@@ -42,7 +42,7 @@ The system leverages the unique phosphorescent decay properties of physical mate
 
 ---
 
-## 🏗️ System Architecture
+## System Architecture
 
 The project is divided into three primary components:
 
@@ -81,7 +81,7 @@ The project is divided into three primary components:
 
 ---
 
-## 🔑 The Triple-Key Verification Logic
+## The Triple-Key Verification Logic
 
 To achieve maximum security, the system verifies three distinct "Keys" extracted from a single phosphorescent image:
 
@@ -115,7 +115,7 @@ To achieve maximum security, the system verifies three distinct "Keys" extracted
 
 ---
 
-## 🛠️ Technology Stack
+## Technology Stack
 
 ### Backend
 - **Language**: Python 3.10
@@ -143,7 +143,7 @@ To achieve maximum security, the system verifies three distinct "Keys" extracted
 
 ---
 
-## ✨ Features
+## Features
 
 ### Security Features
 - **Triple-Key Verification**: Spatial, intensity, and temporal domain validation
@@ -169,7 +169,7 @@ To achieve maximum security, the system verifies three distinct "Keys" extracted
 
 ---
 
-## 📦 Installation
+## Installation
 
 ### Prerequisites
 
@@ -268,7 +268,7 @@ brew services start mongodb-community  # macOS
 
 ---
 
-## 🚀 Usage
+## Usage
 
 ### Enrolling a New Tag
 
@@ -320,7 +320,7 @@ curl -X POST http://localhost:8001/verify \
 
 ---
 
-## 📚 API Documentation
+## API Documentation
 
 ### Endpoints
 
@@ -428,7 +428,7 @@ Main authentication endpoint.
 
 ---
 
-## 🔒 Security Features
+## Security Features
 
 ### Triple-Key Verification
 - **Binary Key**: Spatial domain verification with shift tolerance
@@ -449,7 +449,7 @@ Main authentication endpoint.
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 TDM-PUF-Project/
@@ -488,7 +488,7 @@ TDM-PUF-Project/
 
 ---
 
-## 🤝 Testing
+## Testing
 
 ### Backend Testing
 
@@ -528,7 +528,7 @@ flutter analyze
 
 ---
 
-## 🐛 Troubleshooting
+## Troubleshooting
 
 ### Common Issues
 
@@ -554,7 +554,7 @@ flutter analyze
 
 ---
 
-## 📊 Performance
+## Performance
 
 - **Authentication Time**: < 1 second (typical)
 - **Enrollment Time**: ~2 seconds per time node
@@ -564,7 +564,7 @@ flutter analyze
 
 ---
 
-## 🚧 Future Enhancements
+## Future Enhancements
 
 - [ ] Add API key authentication
 - [ ] Implement rate limiting
@@ -577,7 +577,7 @@ flutter analyze
 
 ---
 
-## 📝 Contributing
+## Contributing
 
 Contributions are welcome! Please follow these steps:
 
@@ -597,13 +597,13 @@ Contributions are welcome! Please follow these steps:
 
 ---
 
-## 📄 License
+## License
 
 This project is licensed under the MIT License - see the LICENSE file for details.
 
 ---
 
-## 👥 Authors
+## Authors
 
 - **Dr. Nouman** - Project Lead
 - **Fraz** - Backend Development
@@ -611,7 +611,7 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 ---
 
-## 📧 Contact
+## Contact
 
 For questions, suggestions, or support:
 - **Email**: [your-email@example.com]
@@ -620,7 +620,7 @@ For questions, suggestions, or support:
 
 ---
 
-## 🙏 Acknowledgments
+## Acknowledgments
 
 - Professor's guidance on TDM-PUF theory
 - OpenCV community for image processing tools
@@ -631,9 +631,9 @@ For questions, suggestions, or support:
 
 <div align="center">
 
-**Built with ❤️ for secure authentication**
+**Built with love for secure authentication**
 
-[⬆ Back to Top](#tdm-puf-triple-key-authentication-system-)
+[Back to Top](#tdm-puf-triple-key-authentication-system-)
 
 </div>
 
